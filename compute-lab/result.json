@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "operation": "sum",
+  "start": 1,
+  "end": 10000,
+  "result": 50005000,
+  "elapsed_ns": 72358,
+  "executed_at": "2026-11-29T03:08:17.824551+00:00",
+  "github_actions": true,
+  "run_id": "46218969749",
+  "commit": "421e940036eb96d47791e49883d947ecfc3b1386",
+  "python": "3.14.4"
+}
