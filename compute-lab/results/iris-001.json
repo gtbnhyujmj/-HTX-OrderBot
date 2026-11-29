@@ -1,0 +1,121 @@
+{
+  "ok": true,
+  "request": {
+    "request_id": "iris-001",
+    "operation": "iris_logistic_regression",
+    "random_state": 42,
+    "test_size": 0.2
+  },
+  "sklearn_version": "1.6.1",
+  "dataset": "sklearn.datasets.load_iris",
+  "shape": [
+    150,
+    4
+  ],
+  "feature_names": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "target_names": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "class_counts": [
+    50,
+    50,
+    50
+  ],
+  "train_count": 120,
+  "test_count": 30,
+  "model": "StandardScaler + LogisticRegression",
+  "accuracy": 0.9333333333333333,
+  "confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      1,
+      9
+    ]
+  ],
+  "actual": [
+    0,
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1,
+    2,
+    2,
+    1,
+    1,
+    0,
+    2,
+    0
+  ],
+  "predicted": [
+    0,
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    2,
+    0,
+    2,
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    2,
+    0
+  ],
+  "elapsed_ns": 6843778,
+  "executed_at": "2026-11-29T03:36:49.938847+00:00",
+  "github_actions": true,
+  "run_id": "46221139902",
+  "commit": "6c484bf1d65c4a14f3be7bc4729373a105b5b6e5"
+}
