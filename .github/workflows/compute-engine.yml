@@ -1,0 +1,28 @@
+name: Compute Engine v0.2
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'compute-lab/request.json'
+permissions:
+  contents: write
+concurrency:
+  group: compute-engine
+  cancel-in-progress: false
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execute bounded request
+        run: python3 compute-lab/engine.py
+      - name: Publish request result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add compute-lab/results/
+          git commit -m "Compute Engine: publish request result"
+          git pull --rebase origin main
+          git push origin HEAD:main
