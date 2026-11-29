@@ -1,0 +1,17 @@
+{
+  "version": "0.2",
+  "ok": true,
+  "request_id": "test-003",
+  "operation": "sum",
+  "parameters": {
+    "start": 1000001,
+    "end": 10000000
+  },
+  "result": 49500004500000,
+  "elapsed_ns": 53105021,
+  "executed_at": "2026-11-29T03:21:50.783823+00:00",
+  "github_actions": true,
+  "run_id": "46220001926",
+  "commit": "74b10060092a03622ef8bf4e4b9208582aa343e3",
+  "python": "3.14.4"
+}
